@@ -108,9 +108,9 @@ class IndexWire extends Component
         $block = $this->findBlock();
         if (! $block) return;
 
-        $this->type = $block->type;
-        $this->title = $block->title;
-        $this->description = $block->description;
+        $this->type = (string) $block->type;
+        $this->title = (string) $block->title;
+        $this->description = (string) $block->description;
         if ($block->image_id) {
             $block->load("image");
             $this->imageUrl = $block->image->storage;

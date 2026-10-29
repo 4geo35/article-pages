@@ -40,10 +40,10 @@
                         <div>{{ $article->slug ?? "-" }}</div>
                     </div>
 
-                    <div class="col w-full sm:w-1/2 md:w-2/3 mb-indent-half">
-                        <h3 class="font-semibold">{{ __("Short description") }}</h3>
-                        <div>{{ $article->short ?? "-" }}</div>
-                    </div>
+{{--                    <div class="col w-full sm:w-1/2 md:w-2/3 mb-indent-half">--}}
+{{--                        <h3 class="font-semibold">{{ __("Short description") }}</h3>--}}
+{{--                        <div>{{ $article->short ?? "-" }}</div>--}}
+{{--                    </div>--}}
 
                     @if ($articleLabels)
                         <div class="col w-full mb-indent-half">
