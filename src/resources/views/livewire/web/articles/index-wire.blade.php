@@ -3,7 +3,7 @@
         <div class="flex flex-wrap mb-indent-half">
             @foreach($labels as $label)
                 <button type="button"
-                        class="btn btn-sm mr-indent-half mb-indent-half {{ in_array($label->slug, $searchLabel) ? 'btn-secondary' : 'btn-outline-secondary' }}"
+                        class="btn btn-sm mr-indent-half mb-indent-half {{ in_array($label->slug, $this->searchLabelSlugs) ? 'btn-secondary' : 'btn-outline-secondary' }}"
                         wire:click="switchLabel('{{ $label->slug }}')">
                     {{ $label->title }}
                 </button>
