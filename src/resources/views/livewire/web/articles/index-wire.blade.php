@@ -18,6 +18,6 @@
         @endforeach
     </div>
     <div class="flex justify-end">
-        {{ $articles->links("tt::pagination.web-live") }}
+        {{ $articles->links("tt::pagination.web-live-links") }}
     </div>
 </div>
