@@ -41,4 +41,9 @@ class Article extends Model implements ArticleModelInterface
             return $this->belongsToMany($labelModelClass);
         }
     }
+
+    public function metaImageUrl(): ?string
+    {
+        return $this->image ? $this->getMetaImageUrlByFileName($this->image->file_name) : null;
+    }
 }
